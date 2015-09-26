@@ -38,7 +38,7 @@ RESPONSE
       "Dewey": "951.5 W46",
       "Author": "Wang  \u738b\u8d35 Gui"
     },
-    "cover": "/opt/workspace/renison-library/trunk/library/static/image/cover/default-book-cover.jpg",
+    "cover": "image/cover/default-book-cover.jpg",
     "title": "Comments on the Historical Status of Tibet, \u897f\u85cf\u5386\u53f2\u5730\u4f4d\u8fa8"
   }
 ]
@@ -67,7 +67,7 @@ RESPONSE
       "Dewey": "951.5 W46",
       "Author": "Wang  \u738b\u8d35 Gui"
     },
-    "cover": "/opt/workspace/renison-library/trunk/library/static/image/cover/default-book-cover.jpg",
+    "cover": "/cover/default-book-cover.jpg",
     "title": "Comments on the Historical Status of Tibet, \u897f\u85cf\u5386\u53f2\u5730\u4f4d\u8fa8"
   }
 ]
