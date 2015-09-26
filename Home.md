@@ -44,9 +44,9 @@ RESPONSE
 ]
 ```
 
-+ /webapp/api/v1/book/search?title={title}
-+ /webapp/api/v1/book/search?author={author}
-+ /webapp/api/v1/book/search?isbn={ISBN}
++ /webapp/api/v1/book/search?field={searchable_field}&keyword={keyword}
++ searchable_field can be: title, author, isbn
++ keyword can be any text
 
   returns book contents that matches the searching criteria
 
