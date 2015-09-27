@@ -56,6 +56,12 @@ RESPONSE
 
   get content of book with given book id
 
+  **"cover" will be the relative path to host**
+
+  | host        | cover path                     |
+  |:-----------:|:------------------------------:|
+  | localhost   | localhost/path/to/cover.jpg/   |
+
  Example:
 
 ```
