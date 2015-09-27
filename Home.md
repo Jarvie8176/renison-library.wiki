@@ -50,6 +50,31 @@ RESPONSE
 
 ```
 
++ /webapp/api/v1/book/{book_id}/ get content of book with given book id
+
+ Example:
+
+```
+GET /webapp/api/v1/book/31187036467049/
+```
+
+RESPONSE
+
+```json
+
+{
+    "content": {
+        "ISBN": null,
+        "Author": "Lu 鲁迅 Xun, Shanghai wenyi chuban she 上海文艺出版社",
+        "Dewey": "814 C L80"
+    },
+    "cover": "image/cover/default-book-cover.jpg",
+    "id": "31187036467049",
+    "title": "Lu Xun - Dawn blossoms plucked at dusk / 朝花夕拾 zhao hua xi shi"
+}
+
+```
+
 + /webapp/api/v1/book/search?field={searchable_field}&keyword={keyword}
 + searchable_field can be: title, author, isbn
 + keyword can be any text
