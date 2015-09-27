@@ -8,7 +8,9 @@ Welcome to the renison-library wiki!
 
 ## GET
 
-+ /webapp/api/v1/book/ get content of all books as a collection of single search results
++ /webapp/api/v1/book/
+
+  get content of all books as a collection of single search results
 
  Example:
 
@@ -50,7 +52,9 @@ RESPONSE
 
 ```
 
-+ /webapp/api/v1/book/{book_id}/ get content of book with given book id
++ /webapp/api/v1/book/{book_id}/
+
+  get content of book with given book id
 
  Example:
 
@@ -76,8 +80,10 @@ RESPONSE
 ```
 
 + /webapp/api/v1/book/search?field={searchable_field}&keyword={keyword}
-+ searchable_field can be: title, author, isbn
-+ keyword can be any text
+
+  searchable_field can be: title, author, isbn
+
+  keyword can be any text
 
   returns book contents that matches the searching criteria
 
