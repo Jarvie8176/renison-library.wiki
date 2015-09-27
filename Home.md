@@ -30,7 +30,7 @@ RESPONSE
                 "Author": "Ge 葛晓音 Xiaoyin",
                 "Dewey": "901 G40"
             },
-            "cover": "image/cover/s5845929.jpg",
+            "cover": "/static/image/cover/s5845929.jpg",
             "id": "31187036461331",
             "title": "Chinese cultural knowledge collection: Historical Scenic Sites in China, Zhongguo de Mingsheng Guji 中国自然地理知识丛书：中国的名胜古迹"
         },
@@ -130,7 +130,7 @@ RESPONSE
                 "Author": "Ge 葛晓音 Xiaoyin",
                 "Dewey": "901 G40"
             },
-            "cover": "image/cover/s5845929.jpg",
+            "cover": "/static/image/cover/s5845929.jpg",
             "id": "31187036461331",
             "title": "Chinese cultural knowledge collection: Historical Scenic Sites in China, Zhongguo de Mingsheng Guji 中国自然地理知识丛书：中国的名胜古迹"
         },
